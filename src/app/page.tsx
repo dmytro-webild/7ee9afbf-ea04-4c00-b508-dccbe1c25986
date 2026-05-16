@@ -69,7 +69,7 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "1",
-          imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg?_wi=1",
           imageAlt: "Piadina gourmet",
         },
         {
@@ -116,7 +116,7 @@ export default function LandingPage() {
           title: "Fatto al momento",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg?_wi=1"
       mediaAnimation="slide-up"
       metricsAnimation="blur-reveal"
     />
@@ -143,7 +143,7 @@ export default function LandingPage() {
           descriptions: [
             "Ogni piadina viene cotta sul momento per voi.",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg?_wi=2",
           imageAlt: "Fresh vegetable quesadilla",
         },
         {
@@ -152,7 +152,7 @@ export default function LandingPage() {
           descriptions: [
             "Ricette storiche tramandate da generazioni.",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg?_wi=2",
           imageAlt: "Fresh vegetable quesadilla",
         },
       ]}
@@ -171,13 +171,13 @@ export default function LandingPage() {
           id: "p1",
           name: "Piadina Crudo e Rucola",
           price: "7.50€",
-          imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-4088.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-4088.jpg?_wi=1",
         },
         {
           id: "p2",
           name: "Crescione Alle Erbe",
           price: "4.50€",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pistachio-eclairs_114579-1606.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pistachio-eclairs_114579-1606.jpg?_wi=1",
         },
         {
           id: "p3",
@@ -263,7 +263,7 @@ export default function LandingPage() {
           quote: "Qualità e gentilezza ogni volta che veniamo.",
           name: "Giusy M.",
           role: "Cliente",
-          imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg?_wi=3",
           imageAlt: "Close-up of delicious slice of pizza",
         },
         {
@@ -272,7 +272,7 @@ export default function LandingPage() {
           quote: "Tra i migliori crescioni di tutta la zona.",
           name: "Nunzio D.",
           role: "Cliente",
-          imageSrc: "http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg?_wi=3",
           imageAlt: "Close-up of delicious slice of pizza",
         },
         {
@@ -281,7 +281,7 @@ export default function LandingPage() {
           quote: "Servizio rapido e sapore super.",
           name: "Marco Rossi",
           role: "Cliente",
-          imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-4088.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-4088.jpg?_wi=2",
           imageAlt: "Close-up of delicious slice of pizza",
         },
         {
@@ -290,7 +290,7 @@ export default function LandingPage() {
           quote: "La mia tappa fissa a Viserba.",
           name: "Anna Bianchi",
           role: "Cliente",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pistachio-eclairs_114579-1606.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pistachio-eclairs_114579-1606.jpg?_wi=2",
           imageAlt: "Close-up of delicious slice of pizza",
         },
       ]}
