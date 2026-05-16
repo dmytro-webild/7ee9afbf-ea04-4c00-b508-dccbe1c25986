@@ -48,7 +48,7 @@ export default function LandingPage() {
             description="Scopri il gusto autentico delle piadine e dei crescioni preparati al momento nel cuore di Piazzetta Dossi."
             buttons={[{ text: "Ordina Ora", href: "#contact" }]}
             carouselItems={[
-                { id: "1", imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg", imageAlt: "Piadina gourmet" },
+                { id: "1", imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg?_wi=1", imageAlt: "Piadina gourmet" },
                 { id: "2", imageSrc: "http://img.b2bpic.net/free-photo/greenies-qutab-greens-herbs-dough-cook-brown-wood-rustic-desk_140725-14966.jpg", imageAlt: "Preparazione artigianale" },
                 { id: "3", imageSrc: "http://img.b2bpic.net/free-photo/pizza-with-large-wine-bottle_23-2148357155.jpg", imageAlt: "Ingredienti freschi" },
                 { id: "4", imageSrc: "http://img.b2bpic.net/free-photo/top-view-food-banquet_23-2149893411.jpg", imageAlt: "Locale accogliente" },
@@ -64,7 +64,7 @@ export default function LandingPage() {
             title="Il Nostro Cuore a Viserba"
             description="Nati dalla passione per le ricette della nonna e l'amore per il territorio, offriamo sapori genuini in un ambiente che vi farà sentire a casa."
             metrics={[{ value: "446+", title: "Recensioni a 5 stelle" }, { value: "100%", title: "Fatto al momento" }]}
-            imageSrc="http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg"
+            imageSrc="http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg?_wi=1"
             mediaAnimation="slide-up"
             metricsAnimation="blur-reveal"
             />
@@ -77,8 +77,8 @@ export default function LandingPage() {
             useInvertedBackground={false}
             features={[
                 { id: "f1", title: "Ingredienti freschi", descriptions: ["Selezionati localmente per garantire freschezza quotidiana."], imageSrc: "http://img.b2bpic.net/free-photo/fresh-vegetable-quesadilla_23-2147893124.jpg", imageAlt: "Fresh vegetable quesadilla" },
-                { id: "f2", title: "Preparazione immediata", descriptions: ["Ogni piadina viene cotta sul momento per voi."], imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg", imageAlt: "Fresh vegetable quesadilla" },
-                { id: "f3", title: "Tradizione Romagnola", descriptions: ["Ricette storiche tramandate da generazioni."], imageSrc: "http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg", imageAlt: "Fresh vegetable quesadilla" }
+                { id: "f2", title: "Preparazione immediata", descriptions: ["Ogni piadina viene cotta sul momento per voi."], imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg?_wi=2", imageAlt: "Fresh vegetable quesadilla" },
+                { id: "f3", title: "Tradizione Romagnola", descriptions: ["Ricette storiche tramandate da generazioni."], imageSrc: "http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg?_wi=2", imageAlt: "Fresh vegetable quesadilla" }
             ]}
             title="Cosa Ci Rende Speciali"
             description="La qualità incontra la rapidità, garantendo un'esperienza culinaria sempre al top."
@@ -92,8 +92,8 @@ export default function LandingPage() {
             gridVariant="bento-grid"
             useInvertedBackground={true}
             products={[
-                { id: "p1", name: "Piadina Crudo e Rucola", price: "7.50€", imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-4088.jpg" },
-                { id: "p2", name: "Crescione Alle Erbe", price: "4.50€", imageSrc: "http://img.b2bpic.net/free-photo/delicious-pistachio-eclairs_114579-1606.jpg" },
+                { id: "p1", name: "Piadina Crudo e Rucola", price: "7.50€", imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-4088.jpg?_wi=1" },
+                { id: "p2", name: "Crescione Alle Erbe", price: "4.50€", imageSrc: "http://img.b2bpic.net/free-photo/delicious-pistachio-eclairs_114579-1606.jpg?_wi=1" },
                 { id: "p3", name: "Piadizza Margherita", price: "6.00€", imageSrc: "http://img.b2bpic.net/free-photo/pizza-cutter-table_23-2147772075.jpg" },
                 { id: "p4", name: "Rotolo Del Giorno", price: "8.00€", imageSrc: "http://img.b2bpic.net/free-photo/elevated-view-garnished-delicious-mexican-nachos-plate-with-wrap-tacos-cutting-board_23-2148042532.jpg" },
                 { id: "p5", name: "Piadina Classica", price: "5.50€", imageSrc: "http://img.b2bpic.net/free-photo/top-view-sandwich-with-salmon-copy-space_23-2148640239.jpg" },
@@ -126,10 +126,10 @@ export default function LandingPage() {
             useInvertedBackground={true}
             testimonials={[
                 { id: "t1", title: "Eccellente", quote: "Posto del cuore per pranzare con un'ottima piadina.", name: "Fabrizio Tinelli", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/close-up-delicious-slice-pizza_23-2148753758.jpg", imageAlt: "Close-up of delicious slice of pizza" },
-                { id: "t2", title: "Una garanzia", quote: "Qualità e gentilezza ogni volta che veniamo.", name: "Giusy M.", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg", imageAlt: "Close-up of delicious slice of pizza" },
-                { id: "t3", title: "Top Romagna", quote: "Tra i migliori crescioni di tutta la zona.", name: "Nunzio D.", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg", imageAlt: "Close-up of delicious slice of pizza" },
-                { id: "t4", title: "Consigliato", quote: "Servizio rapido e sapore super.", name: "Marco Rossi", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-4088.jpg", imageAlt: "Close-up of delicious slice of pizza" },
-                { id: "t5", title: "Top", quote: "La mia tappa fissa a Viserba.", name: "Anna Bianchi", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/delicious-pistachio-eclairs_114579-1606.jpg", imageAlt: "Close-up of delicious slice of pizza" }
+                { id: "t2", title: "Una garanzia", quote: "Qualità e gentilezza ogni volta che veniamo.", name: "Giusy M.", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/italian-bread-calzone-restaurant_501050-901.jpg?_wi=3", imageAlt: "Close-up of delicious slice of pizza" },
+                { id: "t3", title: "Top Romagna", quote: "Tra i migliori crescioni di tutta la zona.", name: "Nunzio D.", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/traditionla-food-kutab-with-herbs-spices_114579-2394.jpg?_wi=3", imageAlt: "Close-up of delicious slice of pizza" },
+                { id: "t4", title: "Consigliato", quote: "Servizio rapido e sapore super.", name: "Marco Rossi", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-4088.jpg?_wi=2", imageAlt: "Close-up of delicious slice of pizza" },
+                { id: "t5", title: "Top", quote: "La mia tappa fissa a Viserba.", name: "Anna Bianchi", role: "Cliente", imageSrc: "http://img.b2bpic.net/free-photo/delicious-pistachio-eclairs_114579-1606.jpg?_wi=2", imageAlt: "Close-up of delicious slice of pizza" }
             ]}
             title="Cosa Dicono i Nostri Clienti"
             description="Passione, qualità e gentilezza sono il nostro biglietto da visita."
